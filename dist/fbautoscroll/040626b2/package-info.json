@@ -1,0 +1,28 @@
+{
+  "app": "FBAutoScroll",
+  "build": "040626b2",
+  "version": "040626b2",
+  "generatedAt": "2026-06-04T22:16:59.420Z",
+  "payload": {
+    "encoding": "base64",
+    "sha256": "317e191e76380d847f89684356f62692d1d83f3692733bd0a35df5de8071f329",
+    "byteLength": 61440
+  },
+  "chunks": [
+    {
+      "index": 1,
+      "file": "og/chunk-001.html",
+      "url": "https://novaboost-fbautoscroll.pages.dev/fbautoscroll/040626b2/og/chunk-001.html",
+      "latestUrl": "https://novaboost-fbautoscroll.pages.dev/fbautoscroll/latest/og/chunk-001.html",
+      "ogObjectId": "",
+      "base64Length": 81920,
+      "base64Sha256": "7b668e3b98a0645abeaca3effcb952559ee00a98d5356a65fd0ad00c9e323f7d"
+    }
+  ],
+  "source": "fbivan-autoscroll.js",
+  "chunkSize": 350000,
+  "payloadFile": "payload.js",
+  "manifestFile": "manifest.html",
+  "manifestUrl": "https://novaboost-fbautoscroll.pages.dev/fbautoscroll/040626b2/manifest.html",
+  "latestManifestUrl": "https://novaboost-fbautoscroll.pages.dev/fbautoscroll/latest/manifest.html"
+}
